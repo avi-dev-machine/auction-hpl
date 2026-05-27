@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Venv
+venv/
+.venv/
+env/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Alembic
+alembic/versions/*.py
+
+# Logs
+*.log
+install_log.txt
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads / temp
+uploads/
+tmp/
